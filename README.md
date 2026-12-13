@@ -4,9 +4,10 @@
 
 粘一条链接，拿走无水印原片。
 
-[![Android](https://img.shields.io/badge/Android-8.0%2B-3DDC84?logo=android&logoColor=white)](https://github.com/LC-0001/Suying/releases)
+[![Android](https://img.shields.io/badge/Android-12%2B-3DDC84?logo=android&logoColor=white)](https://github.com/LC-0001/Suying/releases)
 [![版本](https://img.shields.io/badge/版本-3.2.0-4C6EF5)](https://github.com/LC-0001/Suying/releases)
 [![体积](https://img.shields.io/badge/APK-46%20MB-868E96)](https://github.com/LC-0001/Suying/releases)
+[![架构](https://img.shields.io/badge/架构-arm64--v8a-868E96)]()
 [![无广告](https://img.shields.io/badge/广告-无-2F9E44)]()
 [![无需 Root](https://img.shields.io/badge/Root-不需要-2F9E44)]()
 
@@ -62,6 +63,9 @@
 1. 打开 [Releases](https://github.com/LC-0001/Suying/releases)，下载最新的 `.apk`
 2. 点安装，系统提示「未知来源」时允许一次（浏览器或文件管理器）
 3. 装完直接打开，不需要任何额外配置
+
+**系统要求**：Android 12（API 31）及以上，64 位机型（arm64-v8a）。
+32 位老机型装不上，这是硬限制——内嵌的 Python 运行时与 FFmpeg 都只编了 arm64。
 
 > 3.0 起解析后端已内嵌在安装包里，**不需要装 Termux**，也不需要 root。
 > 升级到 3.1.7 之后包名变更，是一次性的；升级前建议先在设置里导出备份。
