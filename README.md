@@ -1,11 +1,13 @@
 <div align="center">
 
+<img src="docs/banner.png" width="820" alt="溯影 · Sourcepix">
+
 # 溯影 · Sourcepix
 
 粘一条链接，拿走无水印原片。
 
 [![Android](https://img.shields.io/badge/Android-12%2B-3DDC84?logo=android&logoColor=white)](https://github.com/LC-0001/Suying/releases)
-[![版本](https://img.shields.io/badge/版本-3.2.0-4C6EF5)](https://github.com/LC-0001/Suying/releases)
+[![版本](https://img.shields.io/badge/版本-3.2.2-4C6EF5)](https://github.com/LC-0001/Suying/releases)
 [![体积](https://img.shields.io/badge/APK-46%20MB-868E96)](https://github.com/LC-0001/Suying/releases)
 [![架构](https://img.shields.io/badge/架构-arm64--v8a-868E96)]()
 [![无广告](https://img.shields.io/badge/广告-无-2F9E44)]()
@@ -55,6 +57,21 @@
 - **后台队列**：多个任务排队下载，切到别的 App 也不断
 - **下载记录**：保存过什么一目了然，重复链接会提示
 - **深浅主题**：玻璃质感界面，两种主题都跟系统走
+
+---
+
+## 界面
+
+<p align="center">
+  <img src="docs/shot-parse.webp" width="232" alt="解析结果">
+  &nbsp;
+  <img src="docs/shot-settings.webp" width="232" alt="设置 · 外观">
+  &nbsp;
+  <img src="docs/shot-more.webp" width="232" alt="设置 · 备份与其他">
+</p>
+
+卡片是玻璃质感的，背景可以换成自己的照片。三档玻璃质感从"清透"到"浓郁"，
+嫌花哨还有简约模式——只留磨砂，按钮仍保留折射。
 
 ---
 
