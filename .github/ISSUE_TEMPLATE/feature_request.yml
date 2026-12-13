@@ -1,0 +1,44 @@
+name: 功能建议
+description: 新平台支持、界面改进、用法上的想法
+title: "[建议] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        建议不必写得像需求文档，说清楚「你想做什么、现在卡在哪」就够了。
+        不一定会实现，但会看。
+
+  - type: dropdown
+    id: type
+    attributes:
+      label: 属于哪一类
+      options:
+        - 支持新的站点
+        - 现有功能不好用
+        - 界面 / 交互
+        - 性能 / 体积
+        - 其他
+    validations:
+      required: true
+
+  - type: textarea
+    id: need
+    attributes:
+      label: 你希望解决什么
+      placeholder: |
+        我想把小红书的多图笔记一次性全部保存，现在要一张张点。
+    validations:
+      required: true
+
+  - type: textarea
+    id: now
+    attributes:
+      label: 现在怎么绕过的
+      description: 如果有临时办法，写一下；没有就留空。
+
+  - type: input
+    id: site
+    attributes:
+      label: 如果是要新站点，给个示例链接
+      description: 示例链接请用公开内容，不要贴个人主页或私密内容。

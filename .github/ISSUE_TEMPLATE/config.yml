@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 常见问题
+    url: https://github.com/LC-0001/Suying#常见问题
+    about: 解析失败、闪退、下载不动，先看这里，一半的问题有答案
+  - name: 下载最新版本
+    url: https://github.com/LC-0001/Suying/releases
+    about: 旧版本的问题多半已经修了，先确认用的是最新版
+  - name: 安全问题的报告方式
+    url: https://github.com/LC-0001/Suying/blob/main/SECURITY.md
+    about: 涉及安全的问题请按这里的流程走，不要直接开公开 Issue
