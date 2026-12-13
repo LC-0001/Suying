@@ -2,8 +2,6 @@
 
 <img src="docs/banner.png" width="820" alt="溯影 · Sourcepix">
 
-# 溯影 · Sourcepix
-
 粘一条链接，拿走无水印原片。
 
 [![Android](https://img.shields.io/badge/Android-12%2B-3DDC84?logo=android&logoColor=white)](https://github.com/LC-0001/Suying/releases)
